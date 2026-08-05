@@ -3,7 +3,7 @@
 - 👀 I’m interested in Embodied AI, Robot learning, 3D Vision
 - 🌱 I’m currently researching  Imitation learning, Contact rich Manipulation, Reinforcement learning
 - 💞️ I’m looking to collaborate on robotic manipulation and 3D vision
-- 📫 How to reach me mingyumei@zju.edu.cn
+- 📫 How to reach me zming6660121@gmail.com
 .
 
 <!---
